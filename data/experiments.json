@@ -1,0 +1,47 @@
+[
+  {
+    "inputs": {
+      "a": 1.0,
+      "b": 2.0,
+      "c": 3.0
+    },
+    "outputs": {
+      "y1": 0.5,
+      "y2": 1.2
+    },
+    "image_path": null,
+    "timestamp": "2026-03-26T16:26:36.386387",
+    "notes": "seed record 1",
+    "metadata": {}
+  },
+  {
+    "inputs": {
+      "a": 2.0,
+      "b": 3.0,
+      "c": 4.0
+    },
+    "outputs": {
+      "y1": 0.7,
+      "y2": 1.0
+    },
+    "image_path": null,
+    "timestamp": "2026-03-26T16:26:36.386709",
+    "notes": "seed record 2",
+    "metadata": {}
+  },
+  {
+    "inputs": {
+      "a": 3.0,
+      "b": 4.0,
+      "c": 5.0
+    },
+    "outputs": {
+      "y1": 0.9,
+      "y2": 0.8
+    },
+    "image_path": null,
+    "timestamp": "2026-03-26T16:26:36.386716",
+    "notes": "seed record 3",
+    "metadata": {}
+  }
+]
